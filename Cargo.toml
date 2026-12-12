@@ -1,0 +1,19 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-one-time-operations"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "One-time operations for Laravel for Rust: code that runs once per environment after a deploy, inline or queued, tracked in an operations table"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-one-time-operations"
+keywords = ["laravel", "operations", "deploy", "migrations"]
+
+[lib]
+name = "laravel_rust_one_time_operations"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
