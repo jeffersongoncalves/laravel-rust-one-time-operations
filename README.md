@@ -2,6 +2,10 @@
 
 # Laravel Rust One-Time Operations
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-one-time-operations?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-one-time-operations/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-one-time-operations/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-one-time-operations/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-one-time-operations?style=flat-square)](LICENSE.md)
+
 Code that runs once per environment, after a deploy, in a [Laravel for Rust](https://laravel.com/rust/docs) app: data fixes, backfills, seeding new settings. Each operation runs once, in name order, inline or on the queue, and an `operations` table records what already ran.
 
 A Rust take on [timokoerber/laravel-one-time-operations](https://github.com/TimoKoerber/laravel-one-time-operations), the base of [filament-one-time-operations](https://github.com/jeffersongoncalves/filament-one-time-operations). Same design as [laravel-go-one-time-operations](https://github.com/jeffersongoncalves/laravel-go-one-time-operations).
