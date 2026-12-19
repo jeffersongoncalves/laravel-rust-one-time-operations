@@ -12,8 +12,8 @@ keywords = ["laravel", "operations", "deploy", "migrations"]
 name = "laravel_rust_one_time_operations"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
